@@ -113,3 +113,16 @@ Please ensure that your code adheres to the project's coding standards and inclu
 License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
+
+keywords
+
+- e-generator
+- backend
+- Node.js
+- Express.js
+- TypeScript
+- MongoDB
+- Mongoose
+- CLI
+- code generation
