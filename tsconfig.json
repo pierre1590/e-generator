@@ -1,0 +1,28 @@
+{
+  "compilerOptions": {
+    // Specifica il target di compilazione. 'es6' è una scelta sicura per Node.js moderno.
+    "target": "es6",
+    
+    // Specifica il sistema di moduli. 'commonjs' è lo standard per Node.js.
+    "module": "commonjs",
+    
+    // Abilita l'interoperabilità tra i moduli CommonJS e ES6.
+    "esModuleInterop": true,
+    
+    // Specifica la cartella di output dove verranno salvati i file compilati.
+    "outDir": "./dist",
+    
+    // Abilita controlli di tipo più rigorosi per un codice più pulito e sicuro.
+    "strict": true,
+    
+    // Ignora i controlli di tipo sui file di libreria.
+    "skipLibCheck": true,
+    
+    // Assicura che i nomi dei file siano consistenti (es. maiuscole/minuscole).
+    "forceConsistentCasingInFileNames": true
+  },
+  // Includi solo il file sorgente principale.
+  "include": [
+    "index.ts"
+  ]
+}
